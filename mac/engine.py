@@ -7,7 +7,7 @@ from pathlib import Path
 from .config import Settings
 
 # where tensorfold_sha lives until the family reaches TensorFold's main: a tag, since the PR branch is rebased
-TENSORFOLD_REPO = "https://github.com/BobClawblaw/TensorFold"
+TENSORFOLD_REPO = "https://github.com/cantkow/TensorFold"
 TENSORFOLD_REF = "refs/tags/uocr-f7c686f36"
 
 
